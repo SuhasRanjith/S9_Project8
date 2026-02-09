@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import axios from "axios";
 import "../components/styles.css";
 
+
 const Temperature = () => {
   const [city, setCity] = useState("");
   const [temp, setTemp] = useState(null);
@@ -51,6 +52,10 @@ const handleBtnclick = () => {
       <div className="head">
         <Link to="/">Main Page</Link>{" "}
         <Link to="/temperature">Weather Page</Link>
+        <Link to="/population" >Population Page</Link>
+        <Link to="/education">Education Page</Link>
+        <Link to="/water">Water Resources Page</Link>
+        <Link to="/food">Food Page</Link>
         <h3>Welcome to API access via Axios - Weather Page!</h3>
       </div>
 
